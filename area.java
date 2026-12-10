@@ -1,7 +1,7 @@
 //wap to area of circle user input the radius
 import java.util.*;
 public class area {
-    public static void main(String[] args){
+    public static void main(string[] args){
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter the radius:");
         double radius = sc.nextDouble();

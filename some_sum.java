@@ -2,7 +2,7 @@
 
 import java.util.*;
 public class some_sum {
-    public  static void main(String args[]){
+    public  static void main(string args[]){
     Scanner sc = new Scanner(System.in);
     int n = sc.nextInt();
     int a = sc.nextInt();

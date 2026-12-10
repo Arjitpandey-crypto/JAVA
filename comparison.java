@@ -3,10 +3,10 @@
 
 import java.util.*;
 public class comparison {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
         int a = sc.nextInt();
-        String s = sc.next();
+        string s = sc.next();
         int b = sc.nextInt();
         switch(s){
             case"<":

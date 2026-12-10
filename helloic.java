@@ -2,9 +2,9 @@
 import java.util.*;
 
 public class helloic {
-    public static void main(String args[]) {
+    public static void main(string args[]) {
         Scanner sc = new Scanner(System.in);
-        String S = sc.next();
+        string S = sc.next();
         System.out.println("Hello, " + S);
     }
 }

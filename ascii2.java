@@ -1,7 +1,7 @@
 //wap to print any charcter ASCII value 
 import java.util.*;
 public class ascii2 {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter character:");
          char ch = sc.next().charAt(0);

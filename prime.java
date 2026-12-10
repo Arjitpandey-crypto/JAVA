@@ -2,7 +2,7 @@
 
 import java.util.*;
 public class prime {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
         int x = sc.nextInt();
         boolean isprime = true;

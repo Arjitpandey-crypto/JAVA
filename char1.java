@@ -2,7 +2,7 @@
 import java.util.*;
 
 public class char1 {
-    public static void main(String args[]) {
+    public static void main(string args[]) {
         Scanner sc = new Scanner(System.in);
         char x = sc.next().charAt(0);
         if(Character.isUpperCase(x)) {

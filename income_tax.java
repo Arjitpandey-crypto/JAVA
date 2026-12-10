@@ -1,6 +1,6 @@
 import java.util.*;
 public class income_tax {
-public static void main(String args[]){
+public static void main(string args[]){
     Scanner sc = new Scanner(System.in);
     System.out.print("enter income:");
     int income = sc.nextInt();

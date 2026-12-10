@@ -1,6 +1,6 @@
 import java.util.*;
 public class operator {
-    public static void main(String args []){
+    public static void main(string args []){
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter first value:");
         int a = sc.nextInt();

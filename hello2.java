@@ -1,8 +1,8 @@
 import java.util.*;
 public class hello2 {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
-        String a = sc.next();
+        string a = sc.next();
         System.out.println("HELLO," + a);
     }
 }

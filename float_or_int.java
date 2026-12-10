@@ -3,7 +3,7 @@
 
 import java.util.*;
 public class float_or_int {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
         double N = sc.nextDouble();
         int integerpart = (int)N;

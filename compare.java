@@ -1,7 +1,7 @@
 
     import java.util.*;
 public class compare {
-    public static void compare(String x, String y){
+    public static void compare(string x, string y){
        if(x.compareTo(y) <= 0){
         System.out.println(x);
        }
@@ -9,10 +9,10 @@ public class compare {
         System.out.println(y);
        }
     }
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
-        String x = sc.next();
-        String y = sc.next();
+        string x = sc.next();
+        string y = sc.next();
         compare(x,y);
     }
 }

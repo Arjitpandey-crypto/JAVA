@@ -1,7 +1,7 @@
 
 import java.util.*;
 public class palindrome_function {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a number:");
         int palindrome = sc.nextInt();

@@ -1,7 +1,7 @@
 //codeforeces sheet 1 (problem:-R)
 import java.util.*;
 public class age_in_days {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         int years = n / 365;

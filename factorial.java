@@ -3,7 +3,7 @@
 
 import java.util.*;
 public class factorial {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
         int t = sc.nextInt();
         while(t--> 0){

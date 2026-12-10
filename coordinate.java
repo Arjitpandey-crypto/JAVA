@@ -1,7 +1,7 @@
 //codeforeces sheet 1 (problem:-Q)
 import java.util.*;
 public class coordinate {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
         double a = sc.nextDouble();
         double b = sc.nextDouble();

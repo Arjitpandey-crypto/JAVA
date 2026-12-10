@@ -2,7 +2,7 @@
 
 import java.util.*;
 public class three_number {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
         int k = sc.nextInt();
         int s = sc.nextInt();

@@ -1,6 +1,6 @@
 import java.util.*;
 public class summation {
-    public static void main(String[] args){
+    public static void main(string[] args){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         long[] arr = new long[n];

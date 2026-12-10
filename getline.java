@@ -1,7 +1,7 @@
 
     import java.util.*;
 public class getline {
-    public static void getline(String s){
+    public static void getline(string s){
         for(int i=0; i<s.length(); i++){
             if(s.charAt(i)=='\\'){
                 break;
@@ -12,10 +12,10 @@ public class getline {
 
         }
     }
-    public static void main(String args[]){
+    public static void main(string args[]){
 
         Scanner sc = new Scanner(System.in);
-        String s = sc.nextLine();
+        string s = sc.nextLine();
         getline(s);
     }
     

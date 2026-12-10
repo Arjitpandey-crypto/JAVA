@@ -2,7 +2,7 @@
 
 import java.util.*;
 public class interval {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
         double x = sc.nextDouble();
       if(x>=0 && x<=25){

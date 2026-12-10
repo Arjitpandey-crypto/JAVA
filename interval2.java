@@ -2,7 +2,7 @@
 
 import java.util.*;
 public class interval2 {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
         int l1 = sc.nextInt();
         int r1 = sc.nextInt();

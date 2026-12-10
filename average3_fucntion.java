@@ -1,6 +1,6 @@
 import java.util.*;
 public class average3_fucntion {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the first number:");
         double x = sc.nextDouble();

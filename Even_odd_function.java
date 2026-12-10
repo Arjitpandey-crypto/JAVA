@@ -1,7 +1,7 @@
 
 import java.util.*;
 public class Even_odd_function {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner (System.in);
         int num;
     System.out.print("Enter an integer:");

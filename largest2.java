@@ -1,7 +1,7 @@
 //print largest of two number 
 import java.util.*;
 public class largest2 {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
         System.out.print("enter first number:");
         int a = sc.nextInt();

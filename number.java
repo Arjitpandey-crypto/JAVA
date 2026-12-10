@@ -1,6 +1,6 @@
 //print number from 1 to 10
 public class number {
-    public static void main(String args[]){
+    public static void main(string args[]){
     int counter = 1;
     while( counter <= 10){
         System.out.println(counter);

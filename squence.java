@@ -3,7 +3,7 @@
 import java.util.*;
 public class squence {
     
-public static void main(String args[]){
+public static void main(string args[]){
     Scanner sc = new Scanner(System.in);
     while(true){
         int n = sc.nextInt();

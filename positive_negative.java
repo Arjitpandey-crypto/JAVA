@@ -1,7 +1,7 @@
 import java.util.*;
 
 public class positive_negative {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
         System.out.print("Enter a number:");
         int n = sc.nextInt();

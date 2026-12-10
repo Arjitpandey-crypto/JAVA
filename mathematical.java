@@ -2,12 +2,12 @@
 
 import java.util.*;
 public class mathematical {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
        int A = sc.nextInt();
-       String S = sc.next();
+       string S = sc.next();
        int B = sc.nextInt();
-       String Q = sc.next();
+       string Q = sc.next();
        int c = sc.nextInt();
 
 

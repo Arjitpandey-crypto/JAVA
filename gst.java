@@ -2,7 +2,7 @@
 //+also try adding 18% gst to item in the bill as an advance problem.
 import java.util.*;
 public class gst {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
          System.out.print("enter the value of first item:");
          float a = sc.nextFloat();

@@ -2,7 +2,7 @@
 
 import java.util.*;
 public class consecutive_odd {
-    public static void main(String args[]){
+    public static void main(string args[]){
         Scanner sc = new Scanner(System.in);
             int t = sc.nextInt();
             for(int j = 1; j <= t; j++){
