@@ -1,4 +1,4 @@
-// serch in a string array your fav item is in which index
+// search in a string array your fav item is in which index
 
 import java.util.*;
 public class linear_search2 {
