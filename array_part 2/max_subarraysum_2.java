@@ -1,4 +1,5 @@
-
+//optimal solution
+//time complexity:-O{n^2}
 public class max_subarraysum_2 {
     public static void maxsubarraysum(int numbers[]){
        int currsum =0;
